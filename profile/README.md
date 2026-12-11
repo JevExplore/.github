@@ -27,7 +27,7 @@
 | <a href="https://github.com/uemy6unoh"><img src="https://github.com/uemy6unoh.png?size=120" width="88" alt="김영환"></a> | <a href="https://github.com/cres17"><img src="https://github.com/cres17.png?size=120" width="88" alt="문준석"></a> | <a href="https://github.com/sehyun001212"><img src="https://github.com/sehyun001212.png?size=120" width="88" alt="박세현"></a> | <a href="https://github.com/S-Gihun"><img src="https://github.com/S-Gihun.png?size=120" width="88" alt="손기훈"></a> | <a href="https://github.com/YunhuiHwang"><img src="https://github.com/YunhuiHwang.png?size=120" width="88" alt="황윤희"></a> |
 |:---:|:---:|:---:|:---:|:---:|
 | **김영환**<br><a href="https://github.com/uemy6unoh">@uemy6unoh</a> | **문준석**<br><a href="https://github.com/cres17">@cres17</a> | **박세현**<br><a href="https://github.com/sehyun001212">@sehyun001212</a> | **손기훈**<br><a href="https://github.com/S-Gihun">@S-Gihun</a> | **황윤희**<br><a href="https://github.com/YunhuiHwang">@YunhuiHwang</a> |
-| PM · AI/Data<br><sub>정규화 파이프라인<br>가상 데이터 생성</sub> | TL · Infra<br><sub>시스템 아키텍처<br>클라우드 인프라</sub> | AI/Data · BE<br><sub>인재 검색 파이프라인</sub> | FE · BE · Data<br><sub>기반 설계, 정규화<br>화면 설계</sub> | AI/Data · BE<br><sub>Neo4j 모델링·적재<br>그래프 질의 처리</sub> |
+| PM · AI/Data<br><sub>정규화 파이프라인<br>가상 데이터 생성</sub> | TL · Infra · BE<br><sub>시스템 아키텍처<br>클라우드 인프라</sub> | AI/Data · BE<br><sub>자연어 질문 분해<br>고객사·프로젝트·기술 정규화</sub> | FE · BE · Data<br><sub>기반 설계, 정규화<br>화면 설계</sub> | AI/Data · BE<br><sub>Neo4j 모델링·적재<br>그래프 질의 처리</sub> |
 
 </div>
 
