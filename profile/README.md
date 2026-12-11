@@ -1,6 +1,8 @@
 <h1 align="center">JevE</h1>
 
-<p align="center"><b>엔티티 정규화 Agent와 관계형 인재 지식 그래프 (결정 모델(Jev) 기반)</b></p>
+<p align="center">자유롭게 적은 프로젝트 이력을 표준 코드로 정규화하고,<br>인재 지식 그래프에서 문장으로 사람을 찾는 서비스</p>
+
+<p align="center"><sub>엔티티 정규화 Agent와 관계형 인재 지식 그래프 (결정 모델(Jev) 기반) · SKALA · 2026.11.02 ~ 2026.12.18</sub></p>
 
 <p align="center">
   <img src="https://img.shields.io/badge/React%2019-61DAFB?style=flat&amp;logoColor=black&amp;logo=react" alt="React 19" height="20">
@@ -16,11 +18,21 @@
   <img src="https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat&amp;logoColor=white&amp;logo=githubactions" alt="GitHub Actions" height="20">
 </p>
 
+<div align="center">
+
+| <a href="https://github.com/uemy6unoh"><img src="https://github.com/uemy6unoh.png?size=120" width="88" alt="김영환"></a> | <a href="https://github.com/cres17"><img src="https://github.com/cres17.png?size=120" width="88" alt="문준석"></a> | <a href="https://github.com/sehyun001212"><img src="https://github.com/sehyun001212.png?size=120" width="88" alt="박세현"></a> | <a href="https://github.com/S-Gihun"><img src="https://github.com/S-Gihun.png?size=120" width="88" alt="손기훈"></a> | <a href="https://github.com/YunhuiHwang"><img src="https://github.com/YunhuiHwang.png?size=120" width="88" alt="황윤희"></a> |
+|:---:|:---:|:---:|:---:|:---:|
+| **김영환**<br><a href="https://github.com/uemy6unoh">@uemy6unoh</a> | **문준석**<br><a href="https://github.com/cres17">@cres17</a> | **박세현**<br><a href="https://github.com/sehyun001212">@sehyun001212</a> | **손기훈**<br><a href="https://github.com/S-Gihun">@S-Gihun</a> | **황윤희**<br><a href="https://github.com/YunhuiHwang">@YunhuiHwang</a> |
+| PM · AI/Data<br><sub>정규화 파이프라인<br>가상 데이터 생성</sub> | TL · Infra<br><sub>시스템 아키텍처<br>클라우드 인프라</sub> | AI/Data · BE<br><sub>인재 검색 파이프라인</sub> | FE · BE · Data<br><sub>기반 설계, 정규화<br>화면 설계</sub> | AI/Data · BE<br><sub>Neo4j 모델링·적재<br>그래프 질의 처리</sub> |
+
+</div>
+
+
 구성원 프로필에 자유롭게 적은 프로젝트 이력을 회사 표준 코드로 정규화하고, 그 결과로 만든 인재 지식 그래프에서 "신한은행 app 프로젝트 할 건데, 프론트 맡을 만한 사람"처럼 문장으로 사람을 찾는 서비스입니다. 답에는 그 사람이 왜 맞는지 보여주는 프로젝트·기술·고객사 경로가 함께 나옵니다.
 
-SKALA 과정에서 5명이 2026.11.02부터 2026.12.18까지 만들었습니다. 실제 인사 데이터 대신 직접 만든 가상 프로필 200명(이력 4,300행)을 썼습니다.
+SKALA 과정에서 5명이 만들었습니다. 실제 인사 데이터 대신 직접 만든 가상 프로필 200명(이력 4,300행)을 썼습니다.
 
-[문제](#문제) · [화면](#화면) · [구성](#구성) · [정규화](#정규화) · [검색](#검색) · [결과](#결과) · [저장소](#저장소) · [팀](#팀)
+[문제](#문제) · [화면](#화면) · [구성](#구성) · [정규화](#정규화) · [검색](#검색) · [결과](#결과) · [저장소](#저장소)
 
 ## 문제
 
@@ -146,26 +158,12 @@ Jev를 범용 LLM으로 바꿔도 되는지 이력 4,300행(옆 키 오타 2%)�
 
 | 저장소 | 맡은 일 | 기술 |
 |:---:|:---:|:---:|
-| jeve-client | 검색 화면, 관리자 화면, 관계 그래프 | React 19, TypeScript, Vite, Cytoscape, three.js |
-| jeve-server | 로그인·권한, 표준 목록·사전 관리, 검색·검토 중계, 질문 기록 | Spring Boot 4.1, Java 21, PostgreSQL, Redis |
-| jeve-jev | 프로필 이력 정규화 워커, 검토 API | FastAPI, Python 3.12, Jev, OpenAI |
-| jeve-graphdb | Neo4j 그래프 적재, 검색 에이전트 | FastAPI, Python 3.11, Neo4j, OpenAI, Jev |
-| jeve-agent | 비교 실험 (Hybrid RAG, Structured Outputs) | FastAPI, pgvector |
+| **jeve-client** | 검색 화면, 관리자 화면, 관계 그래프 | <img src="https://img.shields.io/badge/React%2019-61DAFB?style=flat&amp;logoColor=black&amp;logo=react" alt="React 19" height="20"> <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat&amp;logoColor=white&amp;logo=typescript" alt="TypeScript" height="20"> <img src="https://img.shields.io/badge/Vite-646CFF?style=flat&amp;logoColor=white&amp;logo=vite" alt="Vite" height="20"> <img src="https://img.shields.io/badge/TanStack%20Query-FF4154?style=flat&amp;logoColor=white&amp;logo=reactquery" alt="TanStack Query" height="20"> <img src="https://img.shields.io/badge/Cytoscape.js-F7DF1E?style=flat&amp;logoColor=black" alt="Cytoscape.js" height="20"> <img src="https://img.shields.io/badge/three.js-000000?style=flat&amp;logoColor=white&amp;logo=threedotjs" alt="three.js" height="20"> <img src="https://img.shields.io/badge/Nginx-009639?style=flat&amp;logoColor=white&amp;logo=nginx" alt="Nginx" height="20"> |
+| **jeve-server** | 로그인·권한, 표준 목록·사전 관리, 검색·검토 중계, 질문 기록 | <img src="https://img.shields.io/badge/Java%2021-ED8B00?style=flat&amp;logoColor=white&amp;logo=openjdk" alt="Java 21" height="20"> <img src="https://img.shields.io/badge/Spring%20Boot%204.1-6DB33F?style=flat&amp;logoColor=white&amp;logo=springboot" alt="Spring Boot 4.1" height="20"> <img src="https://img.shields.io/badge/Spring%20Security-6DB33F?style=flat&amp;logoColor=white&amp;logo=springsecurity" alt="Spring Security" height="20"> <img src="https://img.shields.io/badge/PostgreSQL%2018-4169E1?style=flat&amp;logoColor=white&amp;logo=postgresql" alt="PostgreSQL 18" height="20"> <img src="https://img.shields.io/badge/Redis%207.2-FF4438?style=flat&amp;logoColor=white&amp;logo=redis" alt="Redis 7.2" height="20"> <img src="https://img.shields.io/badge/Flyway-CC0200?style=flat&amp;logoColor=white&amp;logo=flyway" alt="Flyway" height="20"> |
+| **jeve-jev** | 프로필 이력 정규화 워커, 검토 API | <img src="https://img.shields.io/badge/Python%203.12-3776AB?style=flat&amp;logoColor=white&amp;logo=python" alt="Python 3.12" height="20"> <img src="https://img.shields.io/badge/FastAPI-009688?style=flat&amp;logoColor=white&amp;logo=fastapi" alt="FastAPI" height="20"> <img src="https://img.shields.io/badge/Jev-1F2937?style=flat&amp;logoColor=white" alt="Jev" height="20"> <img src="https://img.shields.io/badge/OpenAI-412991?style=flat&amp;logoColor=white" alt="OpenAI" height="20"> <img src="https://img.shields.io/badge/Amazon%20S3-569A31?style=flat&amp;logoColor=white&amp;logo=amazons3" alt="Amazon S3" height="20"> |
+| **jeve-graphdb** | Neo4j 그래프 적재, 검색 에이전트 | <img src="https://img.shields.io/badge/Python%203.11-3776AB?style=flat&amp;logoColor=white&amp;logo=python" alt="Python 3.11" height="20"> <img src="https://img.shields.io/badge/FastAPI-009688?style=flat&amp;logoColor=white&amp;logo=fastapi" alt="FastAPI" height="20"> <img src="https://img.shields.io/badge/Neo4j%205.26-4581C3?style=flat&amp;logoColor=white&amp;logo=neo4j" alt="Neo4j 5.26" height="20"> <img src="https://img.shields.io/badge/OpenAI-412991?style=flat&amp;logoColor=white" alt="OpenAI" height="20"> <img src="https://img.shields.io/badge/Jev-1F2937?style=flat&amp;logoColor=white" alt="Jev" height="20"> <img src="https://img.shields.io/badge/Redis-FF4438?style=flat&amp;logoColor=white&amp;logo=redis" alt="Redis" height="20"> |
+| **jeve-agent** | 비교 실험 (Hybrid RAG, Structured Outputs) | <img src="https://img.shields.io/badge/Python%203.12-3776AB?style=flat&amp;logoColor=white&amp;logo=python" alt="Python 3.12" height="20"> <img src="https://img.shields.io/badge/FastAPI-009688?style=flat&amp;logoColor=white&amp;logo=fastapi" alt="FastAPI" height="20"> <img src="https://img.shields.io/badge/pgvector-4169E1?style=flat&amp;logoColor=white&amp;logo=postgresql" alt="pgvector" height="20"> <img src="https://img.shields.io/badge/BM25%20%2B%20RRF-555555?style=flat&amp;logoColor=white" alt="BM25 + RRF" height="20"> <img src="https://img.shields.io/badge/OpenAI-412991?style=flat&amp;logoColor=white" alt="OpenAI" height="20"> |
 
 </div>
 
 코드 저장소는 비공개입니다.
-
-## 팀
-
-<div align="center">
-
-| 이름 | 역할 | 담당 |
-|:---:|:---:|:---:|
-| 김영환 | PM, AI/Data | 작업 조율, 가상 데이터 생성, 정규화 파이프라인 |
-| 문준석 | TL, Infra | 시스템 아키텍처 설계, 클라우드 인프라 구성 |
-| 박세현 | AI/Data, BE | 인재 검색 파이프라인 설계와 구현 |
-| 손기훈 | FE, BE, Data | 프로젝트 기반 설계, 정규화, 화면 구상과 설계 |
-| 황윤희 | AI/Data, BE | Neo4j 모델링과 적재, 그래프 탐색 기반 질의 처리 |
-
-</div>
