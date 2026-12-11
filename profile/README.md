@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="https://raw.githubusercontent.com/JevExplore/.github/main/profile/assets/jeve-logo.svg" alt="JevE 로고" width="120">
+</p>
+
 <h1 align="center">JevE</h1>
 
 <p align="center">자유롭게 적은 프로젝트 이력을 표준 코드로 정규화하고,<br>인재 지식 그래프에서 문장으로 사람을 찾는 서비스</p>
